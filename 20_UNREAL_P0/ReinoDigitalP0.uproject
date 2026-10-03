@@ -1,0 +1,14 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "Games",
+  "Description": "REINO DIGITAL — P0: persistent realm proof of concept.",
+  "Modules": [
+    {
+      "Name": "ReinoDigitalP0",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "Plugins": []
+}
